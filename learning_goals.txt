@@ -1,0 +1,3 @@
+learn how to use git and github repositry for future projects
+improve in the code debugging for a neat and understantable code
+exited to learn more about learn node js basics 
